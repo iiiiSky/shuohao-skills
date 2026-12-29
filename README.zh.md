@@ -20,11 +20,11 @@
 <table>
 <tr>
 <td width="180"><a href="https://apihot.ai/r/Ab3k9"><img src="assets/apihot-logo.png" alt="APIHot" width="150"></a></td>
-<td><strong><a href="https://apihot.ai/r/Ab3k9">APIHot</a>｜一站式多模态 AI API 服务平台</strong><br>APIHot 提供高性价比的 AI 文本、图像及视频生成服务，一套 API 即可接入多款主流 AI 模型。Seedance、HappyWan 等热门视频生成模型享有极具竞争力的价格，特别适合 AI 短剧、AI 漫剧及规模化视频制作。<br>🎬 Seedance 2.5 — 480p 视频生成 $0.091295/秒起，会员阶梯定价低至 $0.082175/秒。<br>从角色设计、分镜生图到视频生成，帮助创作者降低制作成本，让同样的预算创造更多优质内容。<a href="https://apihot.ai/r/Ab3k9">立即体验 →</a></td>
+<td><strong><a href="https://apihot.ai/r/Ab3k9">APIHot</a>｜一站式多模态 AI API 服务平台</strong><br>🎬 【Seedance 2.5】视频生成低至 $0.09/秒，约 10 秒不到 $1；会员价低至 $0.08/秒，同样预算可多生成约 11% 视频时长。<br>一套 API 即可接入多款主流 AI 模型。Seedance、HappyWan 等热门视频生成模型享有极具竞争力的价格，特别适合 AI 短剧、AI 漫剧及规模化视频制作。<a href="https://apihot.ai/r/Ab3k9">立即体验 →</a></td>
 </tr>
 <tr>
 <td width="180"><a href="https://go.apimart.ai/tw-shuohao-skills"><img src="assets/apimart-logo.png" alt="APIMart" width="150"></a></td>
-<td>感谢 <a href="https://go.apimart.ai/tw-shuohao-skills">APIMart</a> 赞助了本项目！APIMart 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 $0.006/张，1 美元可出图 160+ 张。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费，通过<a href="https://go.apimart.ai/tw-shuohao-skills">此注册链接</a>注册即可开用。</td>
+<td>感谢 <a href="https://go.apimart.ai/tw-shuohao-skills">APIMart</a> 赞助了本项目！APIMart 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 $0.0085/张，1 美元可出图 115+ 张。Nano Banana 2 低至 $0.012/张，1 美元可出图 80+ 张，出图速度快且长期稳定。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费，通过<a href="https://go.apimart.ai/tw-shuohao-skills">此注册链接</a>注册即可开用。</td>
 </tr>
 <tr>
 <td width="180"><a href="https://metaso.cn/minimax-h3/?s=reelbench"><img src="assets/metaso-logo.png" alt="秘塔科技" width="150"></a></td>
